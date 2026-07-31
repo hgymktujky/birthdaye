@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday</title>
+<style>@keyframes roseFall {
+  from {
+    transform: translateY(0) rotate(0deg);
+  }
+  to {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
+
+h1 {
+  font-family: "Brush Script MT", "Segoe Script", cursive;
+  font-size: 70px;
+  color: pink;
+  animation: pop 2s ease, glow 1.5s infinite alternate;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px pink;
+  }
+  to {
+    text-shadow: 0 0 30px white;
+  }
+}
+
+body {
+  background: black;
+  color: white;
+  text-align: center;
+  font-size: 50px;
+  margin-top: 200px;
+  overflow: hidden;
+}
+
+.firework 
+
+<script>
+function firework(){
+  let x = Math.random() * window.innerWidth;
+  let y = Math.random() * window.innerHeight * 0.7;
+
+  for(let i = 0; i < 60; i++){
+    let p = document.createElement("div");
+    p.className = "spark";
+
+    p.style.left = x + "px";
+    p.style.top = y + "px";
+
+    let angle = Math.random() * Math.PI * 2;
+    let distance = Math.random() * 180 + 50;
+
+    p.style.setProperty("--x", Math.cos(angle) * distance + "px");
+    p.style.setProperty("--y", Math.sin(angle) * distance + "px");
+
+    document.body.appendChild(p);
+
+    setTimeout(()=>p.remove(),1500);
+  }
+}
+
+setInterval(firework,700);
+</script>
+</style>
+
+</head>
+
+<body>
+
+<h1>happy birthday hdhohy</h1>  
+
+<script>
+function firework(){
+  let x = Math.random()*window.innerWidth;
+  let y = Math.random()*window.innerHeight;
+
+  for(let i=0;i<30;i++){
+    let p=document.createElement("div");
+    p.className="firework";
+    p.style.left=x+"px";
+    p.style.top=y+"px";
+    p.style.setProperty("--x",(Math.random()*300-150)+"px");
+    p.style.setProperty("--y",(Math.random()*300-150)+"px");
+    document.body.appendChild(p);
+
+    setTimeout(()=>p.remove(),1500);
+  }
+}
+
+setInterval(firework,1000);
+</script>
+
+</body>
+
+</script>
+
+</html><script>
+function createRose(){
+  let rose = document.createElement("div");
+  rose.innerHTML = "🌸";
+  rose.style.position = "fixed";
+  rose.style.left = Math.random() * 100 + "vw";
+  rose.style.top = "-50px";
+  rose.style.fontSize = "35px";
+  rose.style.zIndex = "10";
+  rose.style.animation = "roseFall 5s linear";
+
+  document.body.appendChild(rose);
+
+  setTimeout(() => {
+    rose.remove();
+  }, 5000);
+}
+
+setInterval(createRose, 500);
+</script>
